@@ -22,6 +22,7 @@ const Education = () => {
         {r.jobs.map((job, i) => (
           <ResumeCard
             key={job.title}
+            index={i}
             badge={badgeFor(JOB_DATES[i])}
             current={JOB_DATES[i].current}
             title={job.title}
@@ -38,6 +39,7 @@ const Education = () => {
         {r.schools.map((school, i) => (
           <ResumeCard
             key={school.title}
+            index={i}
             badge={badgeFor(SCHOOL_DATES[i], school.badge)}
             current={SCHOOL_DATES[i].current}
             title={school.title}

@@ -15,6 +15,7 @@ const MyServices = () => {
       {t.services.map((service, i) => (
         <ServicesCard
           key={i}
+          index={i}
           icons={ICONS[i]}
           title={service.title}
           subTitle={service.text}

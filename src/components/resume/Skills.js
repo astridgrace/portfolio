@@ -4,6 +4,7 @@ import { FaFlag } from "react-icons/fa";
 import { BiCodeAlt } from "react-icons/bi";
 import { IoIosPaper } from "react-icons/io";
 import { GiCheckMark } from "react-icons/gi";
+import { motion } from "framer-motion";
 import ResumeTitle from "./ResumeTitle";
 import { useLanguage } from "../../i18n/LanguageContext";
 
@@ -11,16 +12,27 @@ import { useLanguage } from "../../i18n/LanguageContext";
 const CODING = ["Flutter", "Laravel", "React", "JavaScript"];
 
 const Tags = ({ items }) => (
-  <ul className="py-4 flex flex-wrap gap-2">
+  <motion.ul
+    className="py-4 flex flex-wrap gap-2"
+    initial="hidden"
+    whileInView="show"
+    viewport={{ once: true, amount: 0.4 }}
+    variants={{ show: { transition: { staggerChildren: 0.07 } } }}
+  >
     {items.map((item) => (
-      <li
+      <motion.li
         key={item}
-        className="text-sm px-3 py-1.5 rounded-full border border-designColor/40 text-designColor bg-designColor/10"
+        variants={{
+          hidden: { opacity: 0, y: 20, scale: 0.8 },
+          show: { opacity: 1, y: 0, scale: 1 },
+        }}
+        whileHover={{ y: -3, scale: 1.05 }}
+        className="text-sm px-3 py-1.5 rounded-full border border-designColor/40 text-designColor bg-designColor/10 cursor-default"
       >
         {item}
-      </li>
+      </motion.li>
     ))}
-  </ul>
+  </motion.ul>
 );
 
 const Column = ({ children }) => (

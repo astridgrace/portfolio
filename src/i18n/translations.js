@@ -123,6 +123,9 @@ const translations = {
       logo: "Logo",
       uiFrontend: "UI/UX + Frontend",
       imageAlt: "Screenshot of the project",
+      viewDetails: "View details",
+      close: "Close",
+      visit: "Visit project",
     },
     contact: {
       address: "Address:",
@@ -266,6 +269,9 @@ const translations = {
       logo: "Logo",
       uiFrontend: "UI/UX + Frontend",
       imageAlt: "Capture d'écran du projet",
+      viewDetails: "Voir les détails",
+      close: "Fermer",
+      visit: "Voir le projet",
     },
     contact: {
       address: "Adresse :",
