@@ -33,6 +33,7 @@ const PROJECTS = [
   {
     title: "BIT Admissions",
     category: "bitAdmissions",
+    link: "https://bit.edu.bf/",
     description: {
       en: "The admissions website of the Burkina Institute of Technology, which I developed and whose admissions process I then managed as admissions assistant.",
       fr: "Le site d’admission du Burkina Institute of Technology, que j’ai développé et dont j’ai ensuite géré le processus d’admission en tant qu’assistante des admissions.",
