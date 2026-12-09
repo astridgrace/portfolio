@@ -1,16 +1,19 @@
 import React from "react";
 import { BsTrophyFill } from "react-icons/bs";
 import { SiAntdesign } from "react-icons/si";
-import { BiCodeAlt } from "react-icons/bi";
-import { FaUsers } from 'react-icons/fa';
+import { FaUsers } from "react-icons/fa";
 import FunFactCard from "./FunFactCard";
+import { useLanguage } from "../../i18n/LanguageContext";
+
+const ICONS = [<BsTrophyFill />, <SiAntdesign />, <FaUsers />];
 
 const FunFact = () => {
+  const { t } = useLanguage();
   return (
     <div className="px-0 grid grid-cols-2 md:grid-cols-3 pb-10">
-      <FunFactCard icon={<BsTrophyFill />} des="2 compétitions remportées" />
-      <FunFactCard icon={<SiAntdesign />} des="10+ projets livrés" />
-      <FunFactCard icon={<FaUsers />} des="4 projets en équipe" />
+      {t.funFacts.map((text, i) => (
+        <FunFactCard key={i} icon={ICONS[i]} des={text} />
+      ))}
     </div>
   );
 };
