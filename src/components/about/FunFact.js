@@ -1,11 +1,10 @@
 import React from "react";
 import { BsTrophyFill } from "react-icons/bs";
-import { SiAntdesign } from "react-icons/si";
-import { FaUsers } from "react-icons/fa";
+import { FaCertificate, FaGlobeAfrica } from "react-icons/fa";
 import FunFactCard from "./FunFactCard";
 import { useLanguage } from "../../i18n/LanguageContext";
 
-const ICONS = [<BsTrophyFill />, <SiAntdesign />, <FaUsers />];
+const ICONS = [<BsTrophyFill />, <FaCertificate />, <FaGlobeAfrica />];
 
 const FunFact = () => {
   const { t } = useLanguage();

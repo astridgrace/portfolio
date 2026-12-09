@@ -6,7 +6,7 @@ import { BiCodeAlt } from "react-icons/bi";
 import ServicesCard from "./ServicesCard";
 import { useLanguage } from "../../i18n/LanguageContext";
 
-const ICONS = [<BiCodeAlt />, <SiAntdesign />, <AiTwotoneAppstore />, <FaDatabase />];
+const ICONS = [<AiTwotoneAppstore />, <SiAntdesign />, <BiCodeAlt />, <FaDatabase />];
 
 const MyServices = () => {
   const { t } = useLanguage();

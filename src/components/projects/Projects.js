@@ -19,9 +19,27 @@ import { useLanguage } from "../../i18n/LanguageContext";
 //   description: { en: "...", fr: "..." },
 //   tech: ["Flutter", "Laravel"],
 //   link: "https://github.com/astridgrace/...",
+// A project without `image` gets a gradient cover with its title.
 const PROJECTS = [
+  {
+    title: "Speak Now",
+    category: "thesis",
+    description: {
+      en: "My Bachelor's thesis: a mobile app for anonymous, secure reporting of harassment, abuse of power and discrimination in schools in Burkina Faso. Students sign in with their school's QR code and a password stored only on their phone, submit reports with photo or audio evidence, and follow their status with an anonymous tracking ID. A web portal lets each school manage reports, and a super-admin dashboard creates schools, generates QR codes and shows anonymised statistics. Designed with 2TUP and UML; publicly defended in July 2025.",
+      fr: "Mon mémoire de licence : une application mobile de signalement anonyme et sécurisé du harcèlement, des abus de pouvoir et des discriminations en milieu scolaire au Burkina Faso. Les élèves se connectent avec le QR code de leur établissement et un mot de passe stocké uniquement sur leur téléphone, envoient des signalements avec photo ou audio, et suivent leur statut grâce à un identifiant anonyme. Un portail web permet à chaque établissement de gérer les signalements, et un tableau de bord super-administrateur crée les écoles, génère les QR codes et affiche des statistiques anonymisées. Conçue avec 2TUP et UML ; soutenue publiquement en juillet 2025.",
+    },
+    tech: ["Flutter", "Dart", "Supabase", "PostgreSQL", "Row-Level Security", "UML"],
+  },
   { title: "Snitch Up", category: "mobileAppTeam", image: workImgThree },
-  { title: "E-clean", category: "mobileApp", image: workImgFour },
+  {
+    title: "E-clean",
+    category: "hackathon",
+    image: workImgFour,
+    description: {
+      en: "A digital solution to a local environmental problem: waste management. This project won Hackathon 226.",
+      fr: "Une solution numérique à un problème environnemental local : la gestion des déchets. Ce projet a remporté le Hackathon 226.",
+    },
+  },
   { title: "BTP", category: "logo", image: workImgOne },
   { title: "Fast Drop", category: "mobileAppTeam", image: workImgSix },
   { title: "BIT APP", category: "mobileApp", image: workImgTwo },

@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import { FiExternalLink, FiX } from "react-icons/fi";
 import { EASE } from "../effects/Reveal";
+import Cover from "./Cover";
 
 // Full-screen view of a project. The image flies from the card to here
 // thanks to the shared `layoutId`.
@@ -39,7 +40,7 @@ const ProjectModal = ({ project, category, description, imageAlt, layoutPrefix, 
           className="w-full h-64 md:h-[28rem] overflow-hidden rounded-t-3xl bg-[#0c1018]"
           transition={{ duration: 0.6, ease: EASE }}
         >
-          <img className="w-full h-full object-cover" src={project.image} alt={imageAlt} />
+          <Cover project={project} alt={imageAlt} zoom={false} />
         </motion.div>
 
         <motion.div
