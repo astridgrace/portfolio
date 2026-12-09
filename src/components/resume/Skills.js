@@ -4,12 +4,24 @@ import { FaFlag } from "react-icons/fa";
 import { BiCodeAlt } from "react-icons/bi";
 import { IoIosPaper } from "react-icons/io";
 import { GiCheckMark } from "react-icons/gi";
+import { FaCertificate } from "react-icons/fa";
 import { motion } from "framer-motion";
 import ResumeTitle from "./ResumeTitle";
 import { useLanguage } from "../../i18n/LanguageContext";
 
 // Add or remove technologies here.
-const CODING = ["Flutter", "Laravel", "React", "JavaScript"];
+const CODING = [
+  "Flutter",
+  "Dart",
+  "Laravel",
+  "PHP",
+  "Python",
+  "HTML",
+  "CSS",
+  "Supabase (PostgreSQL)",
+  "MySQL",
+  "Git",
+];
 
 const Tags = ({ items }) => (
   <motion.ul
@@ -89,6 +101,20 @@ const Skills = () => {
           ))}
         </ul>
       </Column>
+
+      <div className="col-span-9">
+        <ResumeTitle title={s.certifications} icon={<FaCertificate />} />
+        <ul className="py-4 grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-2">
+          {s.certificationList.map((item) => (
+            <li key={item} className="flex items-start gap-3 text-textColor">
+              <span className="text-designColor text-lg mt-0.5">
+                <GiCheckMark />
+              </span>
+              {item}
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   );
 };

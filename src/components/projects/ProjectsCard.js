@@ -8,6 +8,7 @@ import {
 } from "framer-motion";
 import { FiMaximize2 } from "react-icons/fi";
 import { EASE } from "../effects/Reveal";
+import Cover from "./Cover";
 
 // Project card that tilts in 3D under the mouse, with a light reflection.
 // Clicking it opens the project full screen (see ProjectModal).
@@ -65,12 +66,7 @@ const ProjectsCard = ({ project, category, imageAlt, layoutPrefix, index, onOpen
           layoutId={`${layoutPrefix}-image-${project.title}`}
           className="w-full h-52 md:h-60 xl:h-64 mb-4 overflow-hidden relative rounded-2xl bg-[#0c1018] border border-zinc-800/60 shadow-testShwdow group-hover:shadow-greenShadow transition-shadow"
         >
-          <img
-            className="w-full h-full object-cover scale-100 group-hover:scale-110 duration-700"
-            src={project.image}
-            alt={imageAlt}
-            loading="lazy"
-          />
+          <Cover project={project} alt={imageAlt} />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
           <motion.div className="absolute inset-0 pointer-events-none" style={{ background: glare }} />
           <span className="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-black/50 backdrop-blur flex items-center justify-center text-white opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition">

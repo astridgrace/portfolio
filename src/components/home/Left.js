@@ -4,7 +4,7 @@ import { useTypewriter, Cursor } from "react-simple-typewriter";
 import { BsCloudLightningFill } from "react-icons/bs";
 import { FaLinkedin } from "react-icons/fa";
 import { FiMail, FiSend } from "react-icons/fi";
-import CV from "../../assets/Astrid'CV.pdf";
+import CV from "../../assets/CV_Gansonre_Astrid.pdf";
 import { bannerImg } from "../../assets/index";
 import { useLanguage } from "../../i18n/LanguageContext";
 
