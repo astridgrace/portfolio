@@ -12,7 +12,7 @@ const FunFact = () => {
   return (
     <div className="px-0 grid grid-cols-2 md:grid-cols-3 pb-10">
       {t.funFacts.map((text, i) => (
-        <FunFactCard key={i} icon={ICONS[i]} des={text} />
+        <FunFactCard key={i} index={i} icon={ICONS[i]} des={text} />
       ))}
     </div>
   );

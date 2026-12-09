@@ -33,6 +33,32 @@
   }
 
   .cardSurface {
-    @apply bg-surfaceColor border border-zinc-800/70 rounded-2xl shadow-testShwdow;
+    @apply bg-surfaceColor/75 backdrop-blur-sm border border-zinc-800/70 rounded-2xl shadow-testShwdow;
+  }
+}
+
+/* Animated gradient used on the name in the hero */
+.text-gradient-animated {
+  background-image: linear-gradient(90deg, #2f80ed, #56ccf2, #9b51e0, #2f80ed);
+  background-size: 600px 100%;
+  background-repeat: repeat-x;
+  background-attachment: fixed;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-pan 6s linear infinite;
+}
+
+@keyframes gradient-pan {
+  to {
+    background-position: 600px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-gradient-animated,
+  .animate-blob,
+  .animate-blob-slow {
+    animation: none;
   }
 }

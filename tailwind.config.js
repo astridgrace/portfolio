@@ -28,8 +28,15 @@ module.exports = {
       animation: {
         "spin-slow": "spin 15s linear infinite",
         "reverse-spin": "reverse-spin 15s linear infinite",
+        blob: "blob 18s ease-in-out infinite",
+        "blob-slow": "blob 26s ease-in-out infinite reverse",
       },
       keyframes: {
+        blob: {
+          "0%, 100%": { transform: "translate(0, 0) scale(1)" },
+          "33%": { transform: "translate(30vw, 20vh) scale(1.15)" },
+          "66%": { transform: "translate(10vw, 50vh) scale(0.9)" },
+        },
         "reverse-spin": {
           from: {
             transform: "rotate(360deg)",
