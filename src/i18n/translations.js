@@ -31,7 +31,7 @@ const translations = {
     },
     about: {
       hello: "Hello! I'm Astrid Gansonre",
-      p1: "I hold a Bachelor's degree in Computer Science (Programming & Entrepreneurship, with honours) from the Burkina Institute of Technology, where all teaching is in English. I build mobile apps with Flutter and Supabase, and I have worked in Burkina Faso, Ghana and Germany — from a national tax-fraud reporting app to UX design at SAP.",
+      p1: "I work at the Burkina Institute of Technology as a developer and admissions assistant. I hold a Bachelor's degree in Computer Science (Programming & Entrepreneurship, with honours) from the Burkina Institute of Technology, where all teaching is in English. I build mobile apps with Flutter and Supabase, and I have worked in Burkina Faso, Ghana and Germany — from a national tax-fraud reporting app to UX design at SAP.",
       p2: "I'm especially interested in mobile development for social impact, data protection and privacy, digital governance and ICT4D. My final-year project, “Speak Now”, is a secure, anonymous app for reporting abuse in schools in Burkina Faso.",
       age: "Age:",
       residence: "Residence:",
@@ -62,6 +62,11 @@ const translations = {
       education: "Education",
       present: "Present",
       jobs: [
+        {
+          title: "Developer & Admissions Assistant",
+          company: "Burkina Institute of Technology (BIT) — Koudougou",
+          des: "Developed BIT's admissions website and Life Cycle, an internal BIT application, then managed the admissions process that followed as admissions assistant.",
+        },
         {
           title: "UX Designer",
           company: "SAP — Walldorf, Germany",
@@ -127,6 +132,8 @@ const translations = {
       mobileApp: "Mobile app",
       mobileAppTeam: "Mobile app (team)",
       thesis: "Mobile app + web portal — Bachelor's thesis",
+      bitAdmissions: "Admissions website — BIT",
+      bitInternal: "Internal application — BIT",
       hackathon: "Mobile app — Hackathon 226 winner",
       webApp: "Web app",
       logo: "Logo",
@@ -186,7 +193,7 @@ const translations = {
     },
     about: {
       hello: "Bonjour ! Je suis Astrid Gansonre",
-      p1: "Titulaire d’une Licence en informatique (Programmation et Entrepreneuriat, mention Bien) du Burkina Institute of Technology, où tous les cours sont en anglais, je développe des applications mobiles avec Flutter et Supabase. J’ai travaillé au Burkina Faso, au Ghana et en Allemagne : d’une application nationale de signalement des fraudes fiscales jusqu’au design UX chez SAP.",
+      p1: "Je travaille au Burkina Institute of Technology comme développeuse et assistante des admissions. Titulaire d’une Licence en informatique (Programmation et Entrepreneuriat, mention Bien) du Burkina Institute of Technology, où tous les cours sont en anglais, je développe des applications mobiles avec Flutter et Supabase. J’ai travaillé au Burkina Faso, au Ghana et en Allemagne : d’une application nationale de signalement des fraudes fiscales jusqu’au design UX chez SAP.",
       p2: "Je m’intéresse particulièrement au développement mobile à impact social, à la protection des données et de la vie privée, à la gouvernance numérique et aux TIC pour le développement (ICT4D). Mon projet de fin d’études, « Speak Now », est une application sécurisée et anonyme de signalement des abus en milieu scolaire au Burkina Faso.",
       age: "Âge :",
       residence: "Résidence :",
@@ -217,6 +224,11 @@ const translations = {
       education: "Formation",
       present: "Aujourd'hui",
       jobs: [
+        {
+          title: "Développeuse & assistante des admissions",
+          company: "Burkina Institute of Technology (BIT) — Koudougou",
+          des: "Développement du site d’admission du BIT et de Life Cycle, une application interne du BIT, puis gestion de tout le processus d’admission en tant qu’assistante des admissions.",
+        },
         {
           title: "UX Designer",
           company: "SAP — Walldorf, Allemagne",
@@ -282,6 +294,8 @@ const translations = {
       mobileApp: "App mobile",
       mobileAppTeam: "App mobile (équipe)",
       thesis: "App mobile + portail web — mémoire de licence",
+      bitAdmissions: "Site d'admission — BIT",
+      bitInternal: "Application interne — BIT",
       hackathon: "App mobile — lauréate du Hackathon 226",
       webApp: "App web",
       logo: "Logo",

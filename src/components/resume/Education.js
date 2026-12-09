@@ -6,7 +6,12 @@ import ResumeCard from "./ResumeCard";
 import { useLanguage } from "../../i18n/LanguageContext";
 
 // Dates stay here; the texts are in src/i18n/translations.js (same order).
-const JOB_DATES = [{ from: "2025" }, { from: "2024 – 2025" }, { from: "2023" }];
+const JOB_DATES = [
+  { from: "2026", current: true },
+  { from: "2025" },
+  { from: "2024 – 2025" },
+  { from: "2023" },
+];
 const SCHOOL_DATES = [{ from: "2022 – 2025" }, { from: "2024" }, { from: "2022" }];
 
 const Education = () => {

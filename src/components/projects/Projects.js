@@ -30,6 +30,22 @@ const PROJECTS = [
     },
     tech: ["Flutter", "Dart", "Supabase", "PostgreSQL", "Row-Level Security", "UML"],
   },
+  {
+    title: "BIT Admissions",
+    category: "bitAdmissions",
+    description: {
+      en: "The admissions website of the Burkina Institute of Technology, which I developed and whose admissions process I then managed as admissions assistant.",
+      fr: "Le site d’admission du Burkina Institute of Technology, que j’ai développé et dont j’ai ensuite géré le processus d’admission en tant qu’assistante des admissions.",
+    },
+  },
+  {
+    title: "Life Cycle",
+    category: "bitInternal",
+    description: {
+      en: "An internal application of the Burkina Institute of Technology that I developed.",
+      fr: "Une application interne du Burkina Institute of Technology que j’ai développée.",
+    },
+  },
   { title: "Snitch Up", category: "mobileAppTeam", image: workImgThree },
   {
     title: "E-clean",
