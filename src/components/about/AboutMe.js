@@ -16,7 +16,7 @@ const AboutMe = () => {
         <ul className="flex flex-col gap-1">
           <li className="aboutRightLi">
             <span className="aboutRightLiSpan">{t.about.age}</span>
-            20
+            22
           </li>
           <li className="aboutRightLi">
             <span className="aboutRightLiSpan">{t.about.residence}</span>
