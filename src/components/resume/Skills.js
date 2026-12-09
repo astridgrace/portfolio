@@ -5,153 +5,78 @@ import { BiCodeAlt } from "react-icons/bi";
 import { IoIosPaper } from "react-icons/io";
 import { GiCheckMark } from "react-icons/gi";
 import ResumeTitle from "./ResumeTitle";
+import { useLanguage } from "../../i18n/LanguageContext";
+
+// Add or remove technologies here.
+const CODING = ["Flutter", "Laravel", "React", "JavaScript"];
+
+const Tags = ({ items }) => (
+  <ul className="py-4 flex flex-wrap gap-2">
+    {items.map((item) => (
+      <li
+        key={item}
+        className="text-sm px-3 py-1.5 rounded-full border border-designColor/40 text-designColor bg-designColor/10"
+      >
+        {item}
+      </li>
+    ))}
+  </ul>
+);
+
+const Column = ({ children }) => (
+  <div className="col-span-9 md:col-span-4">{children}</div>
+);
+
+const Divider = () => (
+  <div className="w-full h-full hidden lgl:flex justify-center items-center">
+    <span className="w-[1px] h-full bg-zinc-800 inline-flex"></span>
+  </div>
+);
 
 const Skills = () => {
-  return (
-    <div className="w-full grid grid-cols-9 gap-10 lgl:gap-0 px-6">
-      {/* =============== Design and Languages Start here =================== */}
-      <div className="col-span-9 md:col-span-4">
-        <ResumeTitle title="Design" icon={<SiArtstation />} />
-        {/* web Design */}
-        <div className="py-4">
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">Web Development</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[65%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-          {/* web Development */}
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">Web Design</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[70%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-          {/* Mobile Application */}
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">
-              Mobile Application
-            </p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[85%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-          {/* UI Design */}
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">UI Design</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[70%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-        </div>
-      </div>
-      <div className="w-full h-full hidden lgl:flex justify-center items-center">
-        <span className="w-[1px] h-full bg-zinc-800 inline-flex"></span>
-      </div>
-      <div className="col-span-9 md:col-span-4">
-        <ResumeTitle title="Languages" icon={<FaFlag />} />
-        {/* English */}
-        <div className="py-4">
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">French</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[100%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-          {/* Hindi */}
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">English</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[75%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-          {/* Arabic*/}
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">Mooré</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[90%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-          {/* French */}
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">Dioula</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[10%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-        </div>
-      </div>
-      {/* =============== Design and Languages End here ===================== */}
-      {/* =============== Coading and Knowledge Start here ==================== */}
-      {/* =============== Coading and Knowledge End here ==================== */}
+  const { t } = useLanguage();
+  const s = t.skills;
 
-      <div className="col-span-9 md:col-span-4">
-        <ResumeTitle title="Coding" icon={<BiCodeAlt />} />
-        {/* web Design */}
-        <div className="py-4">
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">JavaScript</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[55%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-          {/* web Development */}
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">Flutter</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[70%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-          {/* Mobile Application */}
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">Laravel</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[65%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-          {/* UI Design */}
-          <div className="py-3 border-b-[1px] border-zinc-800">
-            <p className="text-base text-textColor -mb-1.5">React</p>
-            <span className="w-full bg-zinc-600 h-1 inline-flex relative">
-              <span className="w-[55%] h-full absolute top-0 left-0 bg-designColor"></span>
-            </span>
-          </div>
-        </div>
-      </div>
-      <div className="w-full h-full hidden lgl:flex justify-center items-center">
-        <span className="w-[1px] h-full bg-zinc-800 inline-flex"></span>
-      </div>
-      <div className="col-span-9 md:col-span-4">
-        <ResumeTitle title="Knowledges" icon={<IoIosPaper />} />
-        {/* English */}
-        <ul className="py-4 flex flex-col gap-2 border-b-[1px] border-b-zinc-800">
-          <li className="flex items-center gap-4 text-textColor">
-            <span className="text-designColor text-lg">
-              <GiCheckMark />
-            </span>
-            Website hosting
-          </li>
-          <li className="flex items-center gap-4 text-textColor">
-            <span className="text-designColor text-lg">
-              <GiCheckMark />
-            </span>
-            iOS and android apps
-          </li>
-          <li className="flex items-center gap-4 text-textColor">
-            <span className="text-designColor text-lg">
-              <GiCheckMark />
-            </span>
-            Create logo design
-          </li>
-          <li className="flex items-center gap-4 text-textColor">
-            <span className="text-designColor text-lg">
-              <GiCheckMark />
-            </span>
-            Design for print
-          </li>
+  return (
+    <div className="w-full grid grid-cols-9 gap-x-10 lgl:gap-x-0 gap-y-6 px-6 pb-6">
+      <Column>
+        <ResumeTitle title={s.coding} icon={<BiCodeAlt />} />
+        <Tags items={CODING} />
+      </Column>
+      <Divider />
+      <Column>
+        <ResumeTitle title={s.design} icon={<SiArtstation />} />
+        <Tags items={s.designList} />
+      </Column>
+
+      <Column>
+        <ResumeTitle title={s.languages} icon={<FaFlag />} />
+        <ul className="py-4 flex flex-col">
+          {s.languageList.map(({ name, level }) => (
+            <li
+              key={name}
+              className="flex justify-between py-2 border-b-[1px] border-zinc-800 text-textColor"
+            >
+              {name}
+              <span className="text-sm text-textColor/60">{level}</span>
+            </li>
+          ))}
         </ul>
-      </div>
-      {/* =============== Design and Languages End here ===================== */}
+      </Column>
+      <Divider />
+      <Column>
+        <ResumeTitle title={s.knowledge} icon={<IoIosPaper />} />
+        <ul className="py-4 flex flex-col gap-2">
+          {s.knowledgeList.map((item) => (
+            <li key={item} className="flex items-center gap-4 text-textColor">
+              <span className="text-designColor text-lg">
+                <GiCheckMark />
+              </span>
+              {item}
+            </li>
+          ))}
+        </ul>
+      </Column>
     </div>
   );
 };
